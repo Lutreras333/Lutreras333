@@ -2,7 +2,7 @@
 
 **Computer Engineering at UCF (B.S. expected May 2028) · Software Engineer at WWCARGO**
 
-I build software that runs with nobody watching and real money on the line. On the side I put Claude on small screens: smart glasses and a graphing calculator. Each project below links to a public repository. The WWCARGO production code is private, so that link is a case study with runnable samples; the others link to the full source. Looking for a software engineering internship for summer 2027.
+I build software that runs with nobody watching and real money on the line. On the side I put Claude on small screens: smart glasses today, a graphing calculator next. Each project below links to a public repository. The WWCARGO production code is private, so that link is a case study with runnable samples; the others link to the full source. Looking for a software engineering internship for summer 2027.
 
 Orlando, FL · [LinkedIn](https://www.linkedin.com/in/lucas-utreras-acevedo) · lucas@noctix.dev · [noctix.dev](https://noctix.dev)
 
@@ -42,9 +42,9 @@ A voice assistant for Even Realities G2 smart glasses: hold to talk, read Claude
 - **171 passing tests** in 10 test files over 13 source modules, strict TypeScript
 - Answers are parsed mid-stream from partial JSON, paged with Even's font-metrics library, and graphs are drawn on a phone canvas and sent as two image tiles for the 16-shade display
 
-### [TI-84 Claude Client](https://github.com/Lutreras333/ti84-claude-client) · C, ESP32
+### [TI-84 Claude Client](https://github.com/Lutreras333/ti84-claude-client) · C, ESP32 · in progress
 
-Claude on a TI-84 Plus CE graphing calculator. It runs on my own calculator through an ESP32 board: a C program on the calculator (USB host, chat UI) talks to ESP32 firmware (Wi-Fi, streaming over TLS) over a 115200-baud serial protocol I designed, with replies framed by STX/ETX bytes and errors and token usage reported out of band. A hardware build, bench-tested by hand.
+Claude on a TI-84 Plus CE graphing calculator, through an ESP32 board. A C program for the calculator (USB host, chat UI) talks to ESP32 firmware (Wi-Fi, streaming over TLS) over a 115200-baud serial protocol I designed, with replies framed by STX/ETX bytes and errors and token usage reported out of band. The code is written and I am bringing it up on my own calculator now; it does not run end to end yet.
 
 ---
 
