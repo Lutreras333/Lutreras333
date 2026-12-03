@@ -16,6 +16,13 @@ Orlando, FL · [LinkedIn](https://www.linkedin.com/in/lucas-utreras-acevedo) · 
 
 I am the sole designer, builder and operator of an air-cargo company's billing system. Twice a day, unattended, it picks up each new flight from the tracking platform, rebuilds the shipment manifest, keeps the company's books in Google Sheets, e-mails client invoices and books vendor bills in QuickBooks. It replaced hours of daily manual bookkeeping.
 
+<a href="https://github.com/Lutreras333/wwcargo-billing-platform">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lutreras333/wwcargo-billing-platform/main/docs/img/pipeline-dark.svg">
+  <img alt="Diagram of the billing system: three feeds enter one deterministic script that the OS scheduler fires twice a day. It runs five stages in order: Detect, Ingest, Book, Verify, Bill. Book writes Google Sheets, Verify reads it back, Bill posts to QuickBooks Online. A flight that fails a check is held and nothing is sent. Each run reports by e-mail with one of three subject lines." src="https://raw.githubusercontent.com/Lutreras333/wwcargo-billing-platform/main/docs/img/pipeline-light.svg" width="880">
+</picture>
+</a>
+
 - **909 client invoices** created and e-mailed with no person involved between 7 Oct and 17 Nov 2026, up to 105 in one cycle
 - **26 client companies**, six figures of billing a month
 - **1,260 automated tests** (December 2026): all of them run in a pre-push hook, and GitHub Actions re-runs 1,255 of them on every push (the other 5 need real client files or a PDF library the CI image does not carry); the codebase is about 100 Python modules
