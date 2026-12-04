@@ -25,7 +25,7 @@ I am the sole designer, builder and operator of an air-cargo company's billing s
 
 - **909 client invoices** created and e-mailed with no person involved between 7 Oct and 17 Nov 2026, up to 105 in one cycle
 - **26 client companies**, six figures of billing a month
-- **1,260 automated tests** (December 2026): all of them run in a pre-push hook, and GitHub Actions re-runs 1,255 of them on every push (the other 5 need real client files or a PDF library the CI image does not carry); the codebase is about 100 Python modules
+- **1,260 automated tests** (December 2026): all of them run in a pre-push hook, and GitHub Actions re-runs 1,255 of them on every push (the other 5 need real client files or a PDF library the CI image does not carry); the codebase is over 100 Python modules
 - **A deterministic money path.** An invoice goes out unattended only after its flight re-verifies against the source documents; anything that does not reconcile is held and reported. Inside the cycle the only model call reads scanned air waybills, and what it reads is cross-checked against the flight manifest.
 
 The production code is private because it holds client and pricing data. The linked repository is the public case study: the architecture, four engineering write-ups, and runnable samples on fictional data.
@@ -49,9 +49,11 @@ A voice assistant for Even Realities G2 smart glasses: hold to talk, read Claude
 - **171 passing tests** in 10 test files over 13 source modules, strict TypeScript
 - Answers are parsed mid-stream from partial JSON, paged with Even's font-metrics library, and graphs are drawn on a phone canvas and sent as two image tiles for the 16-shade display
 
-### [TI-84 Claude Client](https://github.com/Lutreras333/ti84-claude-client) · C, ESP32 · in progress
+## In progress
 
-Claude on a TI-84 Plus CE graphing calculator, through an ESP32 board. A C program for the calculator (USB host, chat UI) talks to ESP32 firmware (Wi-Fi, streaming over TLS) over a 115200-baud serial protocol I designed, with replies framed by STX/ETX bytes and errors and token usage reported out of band. The code is written and I am bringing it up on my own calculator now; it does not run end to end yet.
+### [TI-84 Claude Client](https://github.com/Lutreras333/ti84-claude-client) · C, ESP32
+
+Claude on a TI-84 Plus CE graphing calculator, through an ESP32 board. A C program for the calculator (USB host, chat UI) talks to ESP32 firmware (Wi-Fi, streaming over TLS) over a 115200-baud serial protocol I designed, with replies framed by STX/ETX bytes and errors and token usage reported out of band. The code is written. The calculator program has not been compiled or run yet, and nothing runs end to end.
 
 ---
 
